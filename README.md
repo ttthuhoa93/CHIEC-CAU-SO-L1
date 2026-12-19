@@ -1,1 +1,1 @@
-# CHI-C-C-U-S---L-N-1
+CHIEC CAU SO L1

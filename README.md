@@ -1,1 +1,0 @@
-CHIEC CAU SO L1
